@@ -31,3 +31,6 @@ This repo was originally made by me to just tweak and play around with other DFT
   <li>Get native ROCm/HIP based build for QE</li>
   <li>Help out with a GPU based version of CP2K for CUDA (assuming latest version), majorly for native Quickstep runs</li>
 </ol>
+
+## Update on the CP2K situation (as of 18 Dec 2026)
+Input Generator pending, otherwise CP2K build has been verified and found a way to make it run on Kaggle. I have tried for exact HFX based meta-GGA Hybrids (mainly wB97M-rV) but it's either extremely slow or not working at all. All in all, generally very slow. It is a CPU only build so far as cuda arch 75 isnt supported by DBCSR, but uses OMP+OpenMPI. Uses the latest version, built with spack for ease (also to reduce setup friction and reduce path changes).
